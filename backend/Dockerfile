@@ -1,5 +1,5 @@
 # O contexto de build é a raiz do repositório, pois as migrations ficam em database/
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 WORKDIR /workspace
 COPY database ./database
 COPY backend/pom.xml ./backend/pom.xml
