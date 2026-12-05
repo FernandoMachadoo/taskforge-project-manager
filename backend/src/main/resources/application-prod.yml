@@ -1,0 +1,12 @@
+# Sem valores padrão para o que é sensível: ProductionGuard impede o boot se faltar.
+spring:
+  datasource:
+    url: ${DATABASE_URL:}
+
+app:
+  jwt-secret: ${JWT_SECRET:}
+  cors-origins: ${CORS_ORIGINS:}
+  seed-demo: ${SEED_DEMO:false}
+  login-limit:
+    # A API fica atrás do proxy da plataforma
+    trusted-proxy-hops: ${TRUSTED_PROXY_HOPS:1}

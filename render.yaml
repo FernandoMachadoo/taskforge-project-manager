@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: taskforge-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: DEMO_MODE
+        value: "true"
+      - key: SEED_DEMO
+        value: "true"
+      # Opcional (desligado): apaga periodicamente o que visitantes criaram (projetos, tarefas e
+      # comentários fora do conteúdo de exemplo). A exclusão é definitiva. Para ligar, descomente.
+      # - key: DEMO_RESET_ENABLED
+      #   value: "true"
+      # - key: DEMO_RESET_MAX_AGE_HOURS
+      #   value: "24"
+      # - key: DEMO_RESET_INTERVAL_MINUTES
+      #   value: "60"
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true

@@ -1,0 +1,7 @@
+# O build usa apenas database/ e backend/
+*
+!database
+!backend
+backend/target
+**/.env
+**/.env.*

@@ -1,0 +1,34 @@
+server:
+  port: ${PORT:8081}
+
+spring:
+  datasource:
+    # Sem DATABASE_URL a API sobe com H2 em memória (nunca no perfil prod).
+    # Produção (Neon): jdbc:postgresql://host.neon.tech/taskforge?sslmode=require
+    url: ${DATABASE_URL:jdbc:h2:mem:taskforge;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1}
+    username: ${DATABASE_USERNAME:sa}
+    password: ${DATABASE_PASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+app:
+  jwt-secret: ${JWT_SECRET:dev-only-secret-troque-em-producao-0123456789}
+  token-hours: 8
+  cors-origins: ${CORS_ORIGINS:http://localhost:5174}
+  seed-demo: ${SEED_DEMO:true}
+  # Demonstração pública: bloqueia gestão de usuários, protege os projetos de exemplo e limita registros
+  demo-mode: ${DEMO_MODE:false}
+  # Opcional, só com demo-mode: apaga conteúdo de visitantes mais antigo que max-age-hours
+  demo-reset:
+    enabled: ${DEMO_RESET_ENABLED:false}
+    max-age-hours: ${DEMO_RESET_MAX_AGE_HOURS:24}
+    interval-minutes: ${DEMO_RESET_INTERVAL_MINUTES:60}
+  time-zone: America/Sao_Paulo
+  login-limit:
+    max-failures: 5
+    window-seconds: 60
+    trusted-proxy-hops: ${TRUSTED_PROXY_HOPS:0}

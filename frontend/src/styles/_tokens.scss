@@ -1,0 +1,65 @@
+$radius: 10px;
+$bp-mobile: 860px;
+$ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0c0f;
+  --surface: #121317;
+  --surface-2: #191b20;
+  --surface-3: #23262c;
+  --line: #24272e;
+  // Borda de campos: 3:1 contra o cartão (WCAG 1.4.11)
+  --line-control: #646a76;
+  --ink: #f2f2f4;
+  --ink-2: #b4b7bf;
+  --ink-3: #8b8f99;
+  --accent: #f26b2b;
+  --accent-strong: #ff8347;
+  // Texto escuro sobre o laranja da marca: cerca de 6:1 (branco dava 3:1)
+  --on-accent: #1c0d04;
+  --accent-soft: rgb(242 107 43 / 14%);
+  --good: #4cc38a;
+  --danger: #f2776f;
+  --on-danger: #1f0807;
+  --priority-low: #6e7480;
+  --priority-medium: #e6b450;
+  --priority-high: #f26b2b;
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 40%);
+  --shadow-pop: 0 24px 64px -12px rgb(0 0 0 / 75%), 0 0 0 1px rgb(255 255 255 / 11%);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f6f3;
+  --surface: #ffffff;
+  --surface-2: #f1f1ed;
+  --surface-3: #e7e7e2;
+  --line: #e3e3dd;
+  --line-control: #85877f;
+  --ink: #17181b;
+  --ink-2: #4f5158;
+  --ink-3: #61636c;
+  // Um tom abaixo do laranja anterior para o texto branco passar de 4,5:1
+  --accent: #c14614;
+  --accent-strong: #a33a0e;
+  --on-accent: #ffffff;
+  --on-danger: #ffffff;
+  --accent-soft: rgb(193 70 20 / 9%);
+  --good: #0a7a3e;
+  --danger: #c62f2b;
+  --priority-low: #6b6e77;
+  --priority-medium: #946a00;
+  --priority-high: #c14614;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --shadow-card: 0 1px 2px rgb(23 24 27 / 6%);
+  --shadow-pop: 0 24px 60px -12px rgb(23 24 27 / 28%), 0 0 0 1px rgb(23 24 27 / 5%);
+}
