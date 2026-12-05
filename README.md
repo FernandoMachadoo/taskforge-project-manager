@@ -1,11 +1,11 @@
 # TaskForge
 
-[![CI](https://github.com/<USUARIO>/taskforge-project-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/<USUARIO>/taskforge-project-manager/actions/workflows/ci.yml)
+[![CI](https://github.com/FernandoMachadoo/taskforge-project-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/FernandoMachadoo/taskforge-project-manager/actions/workflows/ci.yml)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
 Gestão de projetos para equipes: quadro kanban com arrastar e soltar, conversa e histórico em cada tarefa, notificações, relatórios de entrega e permissões por perfil.
 
-**Demonstração ao vivo:** `<URL-DEMO>` · **API:** `<URL-API>`
+**Demonstração ao vivo:** [taskforge-project-manager.vercel.app](https://taskforge-project-manager.vercel.app) · **API:** [taskforge-api-hgxy.onrender.com](https://taskforge-api-hgxy.onrender.com)
 
 > **Aviso:** a instância pública é uma demonstração aberta. Não cadastre dados reais nem informações pessoais. Visitantes não criam nem editam usuários; projetos de exemplo não podem ser excluídos; tarefas de exemplo não podem ser excluídas, renomeadas nem reescritas; e a quantidade de registros é limitada.
 
